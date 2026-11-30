@@ -705,35 +705,6 @@
                 regles: String(data.regles || "")
             };
 
-            // Validation du nombre de ludothèques
-            if (!Number.isInteger(manifest.nb) || manifest.nb < 1) {
-                throw new Error("Manifest invalide : nb doit être un entier supérieur ou égal à 1.");
-            }
-
-            // Vérification de l'existence des dossiers
-            async function checkDirectory(path) {
-                try {
-                    const url = path.replace(/\/?$/, "/") + "_check.txt";
-                    const response = await fetch(url, {method: "GET", cache: "no-store"});
-                    return response.ok;
-                } catch (error) {
-                    return false;
-                }
-            }
-
-            if (!await checkDirectory(manifest.data)) {
-                throw new Error("Dossier data introuvable : " + manifest.data);
-            }
-
-            if (!await checkDirectory(manifest.img)) {
-                throw new Error("Dossier img introuvable : " + manifest.img);
-            }
-
-            if (manifest.regles && !await checkDirectory(manifest.regles)) {
-                console.warn("Dossier regles introuvable : " + manifest.regles);
-                manifest.regles = "";
-            }
-
             return manifest;
             
         }
