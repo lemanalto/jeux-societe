@@ -1,0 +1,13 @@
+{
+    "filtres": {
+        "ages": [7, 10],
+        "joueurs": [1, 2, 3, 4, 5, 6, 7],
+        "duree": [30, 60]
+    },
+    "jeux": [
+        {"nom": "Agent_Avenue"},
+        {"nom": "Concept_Kids_Animals"},
+        {"nom": "Dewan", "emprunt": 1},
+        {"nom": "Great_Plains", "emprunt": 1}
+    ]
+}
