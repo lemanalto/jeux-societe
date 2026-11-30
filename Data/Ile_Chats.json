@@ -1,0 +1,12 @@
+{
+    "nom": "L'Île des Chats",
+    "categories": [
+        "Stratégie",
+        "Aventure, course et simulation"
+    ],
+    "age": "8+",
+    "nbjoueurs": "1-4",
+    "duree": 90,
+    "img": "webp",
+    "resume": "L'Île aux Chats est un jeu de société compétitif, de draft et de placement dans lequel vous devrez sauver autant de chats que possible avant l'arrivée de l'armée de l'infâme Vesh."
+}

@@ -1,0 +1,12 @@
+{
+    "nom": "Dracula vs Van Helsing",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Chaque joueur incarne un personnage différent, Van Helsing ou Dracula.\nVan Helsing gagne la partie s'il parvient à tuer Dracula en lui retirant tous ses points de vie. Dracula gagne la partie en transformant les 4 habitants d'un même district en Vampires ou en Survivant jusqu'à la fin de la partie."
+}

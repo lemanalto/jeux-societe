@@ -1,0 +1,12 @@
+{
+    "nom": "Dewan",
+    "categories": [
+        "Stratégie",
+        "Gestion et développement"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-4",
+    "duree": 40,
+    "img": "webp",
+    "resume": "Pour gagner à Dewan, vous affronterez vos rivaux afin de marquer le plus de points possible.\nPour cela, vous devrez placer stratégiquement vos camps afin d’exploiter au mieux le terrain et les ressources pour remplir les conditions de vos tuiles Histoire. Ce faisant, vous cueillerez des baies et maîtriserez le feu afin de gagner davantage de points."
+}

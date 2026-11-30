@@ -1,0 +1,12 @@
+{
+    "nom": "Croque Carotte",
+    "categories": [
+        "Ambiance",
+        "Délires et rigolades"
+    ],
+    "age": "4+",
+    "nbjoueurs": "2-4",
+    "duree": 20,
+    "img": "webp",
+    "resume": "C'est parti pour une course des lapins complètement folle.\nVotre objectif : la succulente carotte au sommet de la colline. Mais attention, le chemin que mène jusqu'à elle est plein de surprises : de temps en temps, des trous s'ouvrent et boum, les lapins tombent dedans, ou une taupe sans-gêne les pousse sur le côté. Un pont-levis et une clôture puvent aussi gêner le passage.\nQuel petit lapin s'en sortira le mieux avec les trous et les obstacles et atteindra le premier la carotte ?"
+}

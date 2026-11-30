@@ -1,0 +1,12 @@
+{
+    "nom": "Arctic",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-4",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Constituez une pile en récupérant des cartes Animal, jouez les pouvoirs qu’elles vous apportent, et tentez d’amener sur la banquise votre animal totem.\nPour gagner dans Arctic, il s’agit d’obtenir le plus de points en constituant, pour chaque animal, une série de cartes consécutives la plus longue possible, mais aussi en diversifiant vos séries, et en amenant votre animal totem le plus loin possible."
+}

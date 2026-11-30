@@ -1,0 +1,13 @@
+{
+    "nom": "Archeo",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique",
+        "Coopératif"
+    ],
+    "age": "5+",
+    "nbjoueurs": "1-5",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Le passé se cache sous vos pieds. En équipe, partez à la découverte du site de fouilles pour retrouver les fossiles enfouis sous terre. Mais attention, la route est semée d’embûches !"
+}

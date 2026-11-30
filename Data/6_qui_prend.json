@@ -1,0 +1,12 @@
+{
+    "nom": "6 Qui Prend !",
+    "categories": [
+        "Ambiance",
+        "Bluff, hasard et intuition"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-10",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Les cartes de « 6 qui prend » ont 2 valeurs : une valeur numérique (de 1 à 104) qui indique leur future position dans le jeu, et une valeur de 1 à 7 « têtes de boeufs » , qui correspond à des points de pénalité.\nLe but est de récolter le moins possible de têtes de boeufs.\nLe gagnant est celui qui en comptabilise le moins à la fi n du jeu."
+}

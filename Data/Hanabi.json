@@ -1,0 +1,13 @@
+{
+    "nom": "Hanabi",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique",
+        "Coopératif"
+    ],
+    "age": "8+",
+    "nbjoueurs": "2-5",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Un défi coopératif étonnant !\nLes joueurs œuvrent ensemble pour tirer de beaux feux d’artifice. Mais chaque joueur doit tenir son jeu à l’envers : on ne voit pas ses propres cartes ! Il faut donc informer intelligemment ses partenaires, sur les valeurs et les couleurs, et mémoriser les informations reçues."
+}

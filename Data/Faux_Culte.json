@@ -1,0 +1,12 @@
+{
+    "nom": "Faux-Culte",
+    "categories": [
+        "Ambiance",
+        "Délires et rigolades"
+    ],
+    "age": "14+",
+    "nbjoueurs": "2-",
+    "duree": 20,
+    "img": "webp",
+    "resume": " À tour de rôle, chacun pioche une carte et déclame le commentaire avec le ton qui convient. Le premier parmi les autres joueurs, qui devine le titre du film, remporte la carte. À la fin de la partie, le joueur qui a remporté le plus de cartes remportent la partie."
+}

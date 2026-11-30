@@ -1,0 +1,12 @@
+{
+    "nom": "Les Inventeurs",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-5",
+    "duree": 40,
+    "img": "jpg",
+    "resume": "Dans le jeu Les Inventeurs, vous participez à la réalisation d'inventions afin de vous attribuer les brevets qui vous feront gagner des points de victoire."
+}

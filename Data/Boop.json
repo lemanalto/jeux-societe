@@ -1,0 +1,12 @@
+{
+    "nom": "Boop",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Dès que tu déposes un chaton sur le lit, il fait « boop » – ce qui signifie qu’il repousse d’une case tous les chatons qui se trouvent à côté de lui. Aligne trois chatons pour les transformer en chats… et aligne trois chats pour gagner.\n Mais ça n’a rien de facile, puisque ton adversaire et toi passez votre temps à « booper » des chatons dans tous les sens : ils n’en font qu’à leur tête !\n Parviendras-tu à « booper » tes chats pour décrocher la victoire ou te feras-tu éjecter du lit ?"
+}

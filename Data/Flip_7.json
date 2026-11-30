@@ -1,0 +1,12 @@
+{
+    "nom": "Flip 7",
+    "categories": [
+        "Ambiance",
+        "Bluff, hasard et intuition"
+    ],
+    "age": "8+",
+    "nbjoueurs": "3-99",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Dans ce jeu d'ambiance de type stop ou encore, vous allez tenter de retourner des cartes une à une en espérant ne pas retourner deux fois le même numéro."
+}

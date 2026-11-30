@@ -1,0 +1,12 @@
+{
+    "nom": "Exploding Kittens",
+    "categories": [
+        "Ambiance",
+        "Délires et rigolades"
+    ],
+    "age": "7+",
+    "nbjoueurs": "2-5",
+    "duree": 15,
+    "img": "webp",
+    "resume": "Exploding Kittens revisite la célèbre Roulette Russe dans un jeu de cartes où les chatons côtoient d’un peu trop près grenades, missiles nucléaires et torpilles dans un cocktail détonant !\nÀ tour de rôle, les joueurs piochent des cartes du paquet jusqu’à ce qu’un joueur révèle un chaton explosif, provoquant sa mort et sa défaite pour la partie en cours."
+}

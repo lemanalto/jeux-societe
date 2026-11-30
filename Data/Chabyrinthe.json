@@ -1,0 +1,12 @@
+{
+    "nom": "Chabyrinthe",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "6+",
+    "nbjoueurs": "2-4",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Chat déménage !\nUn jeu tactique où il faut créer un parcours sans obstacles pour permettre aux félins de trouver un toit. Déplacez et faites pivoter les cartes gouttières : dès que vous reliez un matou à un foyer accueillant, il est sauvé et vous gagnez des points !"
+}

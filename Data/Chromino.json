@@ -1,0 +1,12 @@
+{
+    "nom": "Chromino",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "6+",
+    "nbjoueurs": "1-6",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Dans cette alternative idéale aux dominos, placez vos pièces de couleur en contact avec les Chrominos déjà posés.\nChaque chromino fait 3 carrés de long, chacun de ces carrés pouvant être d'une couleur différente.\nUne pièce posée doit être posée à côté d'une autre pièce au moins , de façon à ce que la pièce possède deux couleurs connectées avec ses voisines. Pour l’emporter, posez toutes vos pièces."
+}

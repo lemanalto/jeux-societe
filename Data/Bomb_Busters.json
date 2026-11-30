@@ -1,0 +1,13 @@
+{
+    "nom": "Bomb Busters",
+    "categories": [
+        "Ambiance",
+        "Défis, énigmes et quizz",
+        "Coopératif"
+    ],
+    "age": "12+",
+    "nbjoueurs": "2-5",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Bomb Busters est un jeu coopératif. Chacun incarne un démineur d’une seule et même équipe. Le but est de désamorcer ensemble la bombe de la mission choisie. Attention, si un fil rouge est coupé ou si le détonateur arrive sur le dernier cran, la bombe explose !"
+}

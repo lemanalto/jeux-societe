@@ -1,0 +1,12 @@
+{
+    "nom": "Château Combo",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-5",
+    "duree": 25,
+    "img": "webp",
+    "resume": "Dans Château Combo, chaque joueur recrute 9 personnages et les place dans son tableau de 3 cartes par 3.\nChaque personnage vous accorde immédiatement un effet et rapporte des points en fin de partie selon les conditions indiquées sur sa carte.\nAprès 9 tours, lorsque chacun a devant soi 9 personnages, le joueur dont le tableau vaut le plus de points remporte la partie."
+}

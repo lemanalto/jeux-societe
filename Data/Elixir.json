@@ -1,0 +1,12 @@
+{
+    "nom": "Elixir",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "3-8",
+    "duree": 60,
+    "img": "jpg",
+    "resume": "Dans Élixir, chaque joueur est un sorcier qui doit lancer une série de sortilèges, dont les effets perturbent le déroulement de la partie. Le vainqueur est le premier joueur à ne plus avoir de sortilèges en main."
+}

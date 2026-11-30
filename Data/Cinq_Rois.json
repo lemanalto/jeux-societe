@@ -1,0 +1,12 @@
+{
+    "nom": "Les Cinq Rois",
+    "categories": [
+        "Classique",
+        "Jeux de cartes classiques"
+    ],
+    "age": "8+",
+    "nbjoueurs": "1-7",
+    "duree": 45,
+    "img": "webp",
+    "resume": "À chaque manche, les joueurs vont tenter de poser leur cartes en formant des combinaisons. Les cartes restant en mains comptent comme des points négatifs. Le joueur qui en totalise le moins gagne la partie."
+}
