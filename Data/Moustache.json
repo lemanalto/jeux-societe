@@ -1,0 +1,12 @@
+{
+    "nom": "Moustache",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "3-6",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Moustache est un jeu de plis qui se joue par équipe, dans lequel les règles évoluent au fil de la partie. À chaque manche, le hasard détermine qui seront vos coéquipiers et quelle nouvelle règle sera ajoutée pour la partie. À la fin des 4 manches, le joueur avec le plus de points remporte la victoire !"
+}

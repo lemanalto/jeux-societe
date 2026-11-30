@@ -1,0 +1,12 @@
+{
+    "nom": "Qui est-ce ?",
+    "categories": [
+        "Ambiance",
+        "Défis, énigmes et quizz"
+    ],
+    "age": "6+",
+    "nbjoueurs": "2",
+    "duree": 15,
+    "img": "webp",
+    "resume": "Pose des questions auxquelles on peut répondre par oui ou non pour deviner le personnage Mystère de ton adversaire avant qu'il devine le tien."
+}

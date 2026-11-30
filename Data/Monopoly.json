@@ -1,0 +1,12 @@
+{
+    "nom": "Monopoly",
+    "categories": [
+        "Stratégie",
+        "Gestion et développement"
+    ],
+    "age": "8+",
+    "nbjoueurs": "2-6",
+    "duree": 90,
+    "img": "webp",
+    "resume": "Le Monopoly est un jeu de société de stratégie immobilière et économique où les joueurs cherchent à s'enrichir et à ruiner leurs adversaires pour rester le dernier joueur solvable."
+}

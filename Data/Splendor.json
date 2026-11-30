@@ -1,0 +1,12 @@
+{
+    "nom": "Splendor",
+    "categories": [
+        "Stratégie",
+        "Gestion et développement"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-4",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Dans Splendor, vous dirigez une guilde de marchands. À l’aide de jetons symbolisant des pierres précieuses, vous allez acquérir des développements qui produisent de nouvelles pierres (les bonus). Ces bonus réduisent le coût de vos achats et attirent les nobles mécènes.\nChaque tour est rapide : une action et une seule ! Le premier joueur à parvenir à quinze points de prestige en cumulant nobles et développements déclenche la fin de la partie."
+}

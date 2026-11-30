@@ -1,0 +1,12 @@
+{
+    "nom": "Quoridor",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "8+",
+    "nbjoueurs": "2-4",
+    "duree": 15,
+    "img": "webp",
+    "resume": "Votre but : atteindre le premier la ligne opposée. Votre problème : l'adversaire pose des barrières pour vous ralentir ! Rassurez-vous : il doit vous laisser au moins un passage libre. Mais qui aura le chemin le plus court ? Un jeu captivant et vraiment drôle, accessible à tous. Les joueurs se partagent les barrières et chacun pose son pion au centre de sa ligne de départ. A tour de rôle, chacun déplace son pion d'une case, ou pose une barrière afin de ralentir l'adversaire. Les pions doivent contourner les barrières, qui créent un labyrinthe dont il faut sortir très vite, car le premier qui atteint la ligne opposée à sa ligne de départ a gagné !"
+}

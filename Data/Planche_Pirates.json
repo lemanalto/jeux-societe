@@ -1,0 +1,12 @@
+{
+    "nom": "La Planche des Pirates",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "5+",
+    "nbjoueurs": "2-4",
+    "duree": 15,
+    "img": "webp",
+    "resume": "Vous êtes des pirates farceurs. Essayez de dérober les trésors du terrible capitaine Girafe en faisant accuser vos adversaires. Soyez prudents car si le capitaine vous attrape, vous passez à la planche !\nPour chaque trésor que vous réussirez à dérober, vos adversaires se retrouveront avec une caisse au bout de leur planche... ce qui risque bien de les faire basculer.\nLe premier qui tombe a perdu ! "
+}

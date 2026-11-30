@@ -1,0 +1,11 @@
+{
+    "nom": "La Tour Infernale",
+    "categories": [
+        "Classique"
+    ],
+    "age": "6+",
+    "nbjoueurs": "1-4",
+    "duree": 30,
+    "img": "jpg",
+    "resume": "Ce jeu d’adresse demande de l’attention et de la dextérité : il faut garder l’équilibre de la tour en jouant. Le gagnant est le dernier joueur à avoir déplacé une pièce en bois sans faire tomber la tour."
+}

@@ -1,0 +1,11 @@
+{
+    "nom": "Sardines",
+    "categories": [
+        "Mémoire et Association"
+    ],
+    "age": "5+",
+    "nbjoueurs": "2-4",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Quelques secondes pour observer les petites sardines dans son jeu, les mémoriser et les retrouver dans la boîte !"
+}

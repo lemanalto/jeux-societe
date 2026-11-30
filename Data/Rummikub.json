@@ -1,0 +1,12 @@
+{
+    "nom": "Rummikub",
+    "categories": [
+        "Classique",
+        "Jeux de chiffres et lettres"
+    ],
+    "age": "7+",
+    "nbjoueurs": "2-4",
+    "duree": 45,
+    "img": "webp",
+    "resume": "Le grand classique des jeux de chiffres, retrouvez le Rummikub des chiffres dans sa version originale.\nRéalisez des séries ou des suites de chiffres et soyez le premier à vous débarrasser de toutes vos plaques.\nPour cela, vous pourrez créer des combinaisons de chiffres mais aussi compléter ou modifier des combinaisons déjà posées."
+}

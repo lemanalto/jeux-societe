@@ -1,0 +1,12 @@
+{
+    "nom": "Trio",
+    "categories": [
+        "Ambiance",
+        "Bluff, hasard et intuition"
+    ],
+    "age": "7+",
+    "nbjoueurs": "3-6",
+    "duree": 15,
+    "img": "png",
+    "resume": "Soyez le plus rusé pour déduire quels numéros sont dans les mains adverses et sur la table. Trouverez-vous les trios de cartes identiques ?\nDans le jeu de cartes Trio, dévoilez 2 cartes Numéro soit sur la table, soit dans la main d’un joueur (les cartes y sont classées du plus petit au plus grand). Attention, seulement le plus petit numéro ou le plus grand. Si les 2 cartes sont identiques, rejouez ! Trouvez les 3 cartes identiques et vous gagnez ce Trio !\nVous remportez la partie si vous avez 2 ou 3 Trios (en fonction du mode de jeu) ou si vous avez le trio de 7 !"
+}

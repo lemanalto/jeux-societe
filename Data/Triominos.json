@@ -1,0 +1,12 @@
+{
+    "nom": "Triominos",
+    "categories": [
+        "Classique",
+        "Jeux de chiffres et lettres"
+    ],
+    "age": "6+",
+    "nbjoueurs": "2-4",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Triominos combine stratégie et astuce. Les pièces triangulaires s'associent entre elles pour des parties joyeusement conviviales. Tentez de réaliser de nouvelles figures géométriques telles que \"le pont\" ou encore \"l'hexagone\"."
+}

@@ -1,0 +1,12 @@
+{
+    "nom": "Popcorn",
+    "categories": [
+        "Stratégie",
+        "Gestion et développement"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-4",
+    "duree": 60,
+    "img": "webp",
+    "resume": "Devenez gestionnaire de votre salle de cinéma ! Choisissez les meilleurs films pour convaincre vos spectateurs et pour contrarier les cinémas voisins. Un passionnant jeu de gestion/bag building/pose d'ouvriers, sur un thème original et accrocheur !"
+}

@@ -1,0 +1,12 @@
+{
+    "nom": "Saboteur",
+    "categories": [
+        "Ambiance",
+        "Bluff, hasard et intuition"
+    ],
+    "age": "8+",
+    "nbjoueurs": "3-10",
+    "duree": 30,
+    "img": "jpg",
+    "resume": "Dans ce jeu de cartes coopératif, jouez des nains à la recherche de pépites. Attention car parmi vous se cache peut-être un ou plusieurs saboteurs, prêts à tout pour vous empêcher de découvrir les trésors."
+}

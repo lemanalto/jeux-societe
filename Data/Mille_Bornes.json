@@ -1,0 +1,11 @@
+{
+    "nom": "Mille Bornes",
+    "categories": [
+        "Classique"
+    ],
+    "age": "6+",
+    "nbjoueurs": "2-8",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Chaque joueur reçoit 6 cartes. Chaque joueur à son tour pioche une carte et se défausse d'une carte. Dès qu'il a posé un feu vert devant lui il peut aligner les \"bornes\". On peut également freiner ses adversaires avec des cartes attaques. Mais on est parfois arrêté suite aux attaques reçues... Le premier qui totalise \"1000 bornes\" gagne la partie."
+}

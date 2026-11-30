@@ -1,0 +1,12 @@
+{
+    "nom": "Splendor Duel",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Maître d’une guilde de joailliers, vous créez les plus beaux bijoux destinés aux monarques et aux puissants de la Renaissance afin d’accroître votre prestige et votre fortune. Mais vous avez un rival ambitieux et il est temps de montrer votre valeur !"
+}

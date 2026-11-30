@@ -1,0 +1,13 @@
+
+{
+    "nom": "Mistigri",
+    "categories": [
+        "Ambiance",
+        "Délires et rigolades"
+    ],
+    "age": "4+",
+    "nbjoueurs": "2-4",
+    "duree": 15,
+    "img": "jpg",
+    "resume": "Facile à jouer, il suffit de créer des paires de cartes se complétant et de les éliminer. Une fois que chaque joueur est bloqué, il pioche dans au hasard dans le jeu de son voisin et voit s'il peut refaire une paire. Le perdant est celui qui à la fin se retrouve avec Mistigri."
+}

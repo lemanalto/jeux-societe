@@ -1,0 +1,12 @@
+{
+    "nom": "Las Vegas",
+    "categories": [
+        "Ambiance",
+        "Bluff, hasard et intuition"
+    ],
+    "age": "8+",
+    "nbjoueurs": "2-5",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Dans le jeu Las Vegas, les joueurs incarnent des flambeurs tentant leur chance dans le monde tape-à-l'oeil de la célèbre cité du Nevada.\nSix casinos peuvent être visités, chacun d'eux présentant une valeur de dé et une somme totale d'argent pouvant y être gagnée différentes. Round après round, les joueurs vont se poser les mêmes questions : où dois-je placer mes dés afin d'obtenir la majorité à cet endroit ? Où mes adversaires vont-ils placer leurs dés ?\nVisitez 6 casinos aux gains bien différents. Placez astucieusement vos dés pour essayer de remporter un maximum de cash sous le nez de vos adversaires. Bluff, manipulation, coups d'éclats, tout est bon pour arriver à vos fins. Mais soyez prudent, ce genre de lutte autour des plus gros billets peut mal tourner, et vous pourriez risquer de tout perdre."
+}

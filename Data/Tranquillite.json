@@ -1,0 +1,13 @@
+{
+    "nom": "Tranquillité",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique",
+        "Coopératif"
+    ],
+    "age": "8+",
+    "nbjoueurs": "1-5",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Tranquillité est un jeu de stratégie coopératif. Les joueurs devront collaborer pour remplir la mer d’îles et guider le bateau vers leur nouveau foyer avant qu’un joueur n’ait plus de cartes...\nCes cartes doivent être placées de sorte que la grille monte en nombres croissants depuis en bas à gauche, jusqu’en haut à droite. Cependant, ce ne sera pas si simple car, dans le monde de Tranquillité, la seule façon de jouer est en silence. Tous les joueurs gagnent s’ils arrivent à compléter la grille et qu’ils ont placé une carte de Départ et une carte d’Arrivée. Tous les joueurs perdent si l’un des joueurs ne peut plus jouer ou défausser de cartes."
+}

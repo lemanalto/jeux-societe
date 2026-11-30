@@ -1,0 +1,12 @@
+{
+    "nom": "Premier Verger",
+    "categories": [
+        "Mémoire et Association",
+        "Coopératif"
+    ],
+    "age": "2+",
+    "nbjoueurs": "1-4",
+    "duree": 10,
+    "img": "jpg",
+    "resume": "Les joueurs essayent ensemble de cueillir les fruits dans les arbres avant que le corbeau n’arrive au verger.\nLe dé indique le fruit qu’il faut cueillir ou bien si le corbeau avance d’une case-chemin en direction du verger. Si les joueurs réussissent à cueillir tous les fruits avant que le corbeau n’arrive au verger, ils gagnent la partie tous ensemble. Ils ont tous été plus rapides que le gourmand corbeau."
+}

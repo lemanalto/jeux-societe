@@ -1,0 +1,13 @@
+{
+    "nom": "Miams",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique",
+        "Dés"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-5",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Miams est un jeu à cocher dans lequel vous devrez atteindre 50 points avant vos adversaires, grâce à vos jets de dés, que vous combinerez agilement avec vos cartes pouvoirs !"
+}

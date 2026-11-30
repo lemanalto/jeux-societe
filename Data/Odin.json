@@ -1,0 +1,12 @@
+{
+    "nom": "Odin",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "7+",
+    "nbjoueurs": "2-6",
+    "duree": 15,
+    "img": "webp",
+    "resume": "Soyez le premier à vous défausser de toutes les cartes de votre main et à cumuler le moins de points à la fin de la partie."
+}

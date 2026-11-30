@@ -1,0 +1,11 @@
+{
+    "nom": "Uno",
+    "categories": [
+        "Classique"
+    ],
+    "age": "7+",
+    "nbjoueurs": "2-10",
+    "duree": 15,
+    "img": "webp",
+    "resume": "À chaque manche, les participants ont pour objectif de se débarrasser de leurs cartes avant les autres. Le premier qui y arrive arrête la partie. Il marquera des points pour toutes les cartes que ses adversaires ont encore en main à la fin de la partie. Dans UNO, les points s’accumulent d’une manche à une autre, et le premier joueur qui atteint la barre des 500 points remporte le jeu."
+}

@@ -1,0 +1,12 @@
+{
+    "nom": "Scrabble",
+    "categories": [
+        "Classique",
+        "Jeux de chiffres et lettres"
+    ],
+    "age": "10+",
+    "nbjoueurs": "2-4",
+    "duree": 60,
+    "img": "png",
+    "resume": "Le Scrabble est le jeu de plateau classique avec lequel on ne s’ennuie jamais ! Le jeu consiste à former des mots et les placer sur le plateau de la même manière que les mots-croisés. Le défi à relever par les joueurs est de trouver des mots à partir de lettres aux valeurs de points différentes. Le but du jeu est d’obtenir le score le plus élevé grâce à la valeur des lettres augmentées par les cases bonus présentes sur la grille. Les mots peuvent être lus horizontalement ou verticalement et doivent utiliser une lettre déjà posée sur le plateau. Les joueurs s’affrontent en utilisant leurs lettres dans des combinaisons et des placements qui exploitent au mieux la valeur des lettres et les cases bonus de la grille."
+}

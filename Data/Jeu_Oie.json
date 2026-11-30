@@ -1,0 +1,11 @@
+{
+    "nom": "Jeu de l'Oie",
+    "categories": [
+        "Classique"
+    ],
+    "age": "4+",
+    "nbjoueurs": "2-4",
+    "duree": 15,
+    "img": "jpg",
+    "resume": "Un grand classique des jeux de société traditionnel. Le but du jeu de l'Oie est d'être le premier à terminer le parcours en spirale du plateau en arrivant sur la dernière case."
+}

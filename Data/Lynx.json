@@ -1,0 +1,12 @@
+{
+    "nom": "Le Lynx",
+    "categories": [
+        "Ambiance",
+        "Adresse, mémoire et rapidité"
+    ],
+    "age": "5+",
+    "nbjoueurs": "2-6",
+    "duree": 30,
+    "img": "webp",
+    "resume": "Le célèbre jeu d'observation aux 400 images. On assemble le plateau au centre de la table (il sera différent à chaque partie selon le positionnement des pièces). On place le pot au centre et toutes les petites cartes dedans. Chaque joueur reçoit 3 tuiles. Tous les joueurs en même temps regardent leurs tuiles et cherchent les illustrations sur le plateau de jeu. Chaque fois qu'ils en trouvent une ils placent 1 jeton de leur couleur sur le dessin correspondant. Le tour s'arrête quand un joueur a trouvé les illustrations de ses 3 cartes. Les joueurs gagnent les cartes des dessins qu'ils ont trouvés !"
+}

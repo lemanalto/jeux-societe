@@ -1,0 +1,12 @@
+{
+    "nom": "Qwirkle",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "6+",
+    "nbjoueurs": "2-4",
+    "duree": 45,
+    "img": "webp",
+    "resume": "Chaque joueur essaye de marquer le maximum de points en constituant des lignes de tuiles ayant une couleur ou une forme en commun."
+}

@@ -1,0 +1,12 @@
+{
+    "nom": "Mouton Mouton",
+    "categories": [
+        "Ambiance",
+        "Bluff, hasard et intuition"
+    ],
+    "age": "12+",
+    "nbjoueurs": "3-8",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Dans le jeu Mouton Mouton, la communication non verbale est reine. À chaque tour, une carte phrase incomplète est révélée (ex. : “Une pizza sans…”), et chaque binôme doit simultanément donner une réponse. Si les deux mots concordent, la carte est gagnée et vous pouvez décider de continuer… ou de sécuriser les points. Car plus vous enchaînez les bonnes réponses, plus la récompense grimpe, mais un seul mot différent annule tout. Il faudra donc bien se connaître, mais aussi savoir prendre des risques ensemble, pour viser le score parfait !"
+}

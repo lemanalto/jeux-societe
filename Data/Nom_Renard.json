@@ -1,0 +1,12 @@
+{
+    "nom": "Nom d'un Renard !",
+    "categories": [
+        "Stratégie",
+        "Réflexion et tactique"
+    ],
+    "age": "5+",
+    "nbjoueurs": "2-4",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Le poulailler est en émoi : on a volé l'oeuf doré ! Dans le jeu Nom d'un Renard!, incarnez une poule détective et partez à la recherche d'indices pour démasquer le renard coupable.\nVotre scanner ultra sophistiqué vous sera utile pour retirer les innocents de votre liste de suspects et ainsi de retrouver le filou qui tente de filer.\nDans ce jeu coopératif, parviendrez-vous à récolter assez rapidement les indices nécessaires à la capture du voleur avant que celui-ci ne se soit échappé ?"
+}
