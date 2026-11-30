@@ -1,0 +1,2029 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeux de Société</title>
+    <link rel="icon" href="Images/_favicon.ico" type="image/ico">
+
+    <style>
+        :root {
+            --blue: #2563eb;
+            --blue-light: #60a5fa;
+            --text: #333;
+            --text-light: #666;
+            --border: #d1d5db;
+            --background: #f4f4f4;
+            --white: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background);
+            color: var(--text);
+        }
+
+        /* HEADER */
+        header {
+            position: relative;
+            background: linear-gradient(135deg, #1f2937, #111827);
+            color: white;
+            text-align: center;
+            padding: 1.2rem 1rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .game-counts {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .game-count {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 5px 13px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.12);
+            color: var(--border);
+            font-size: 0.9rem;
+        }
+
+        /* NAVIGATION LUDOTHEQUES */
+        .libraries {
+            position: absolute;
+            top: 12px;
+            right: 15px;
+            display: flex;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+            gap: 6px;
+            max-width: 35%;
+        }
+
+        .libraries a {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 20px;
+            color: #e5e7eb;
+            background: rgba(255, 255, 255, 0.10);
+            text-decoration: none;
+            font-size: 0.8rem;
+        }
+
+        .libraries a:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .libraries a.active {
+            background: var(--blue);
+            color: white;
+            font-weight: bold;
+        }
+
+        /* BARRE DES FILTRES */
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin: 15px 10px;
+        }
+
+        /* PANNEAUX DE FILTRES */
+        .filter-group {
+            position: relative;
+        }
+
+        .filter-group summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 9px 28px 9px 12px;
+            font-size: 14px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: var(--white);
+            color: var(--text);
+            white-space: nowrap;
+            user-select: none;
+            min-width: 140px;
+            text-align: left;
+            position: relative;
+        }
+
+        .filter-group summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .filter-group summary::after {
+            content: "▾";
+            color: var(--text-light);
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .filter-group[open] summary {
+            border-color: var(--blue);
+        }
+
+        .filter-group[open] summary::after {
+            content: "▴";
+        }
+
+        .filter-group .filter-options {
+            position: absolute;
+            top: calc(100% + 5px);
+            left: 0;
+            z-index: 20;
+            width: max-content;
+            min-width: 150px;
+            max-height: 280px;
+            overflow-y: auto;
+            padding: 10px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+            white-space: nowrap;
+            scrollbar-gutter: stable;
+        }
+
+        .filter-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 5px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .filter-group label:hover {
+            background: #f3f4f6;
+        }
+
+        .filter-group input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+            margin: 0;
+            accent-color: var(--blue);
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        /* BOUTONS */
+        .action-button {
+            border: none;
+            border-radius: 7px;
+            padding: 10px 13px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .action-button:hover {
+            transform: translateY(-1px);
+        }
+
+        .reset-button,
+        .random-button {
+            flex: 0 1 auto;
+            width: auto;
+            min-width: 150px;
+            max-width: 100%;
+            padding: 10px 12px;
+            white-space: normal;
+            text-align: center;
+        }
+
+        .reset-button {
+            background: #e5e7eb;
+            color: #374151;
+        }
+
+        .reset-button:hover {
+            background: #d1d5db;
+        }
+
+        .random-button {
+            background: var(--blue-light);
+            color: white;
+        }
+
+        .random-button:hover {
+            background: var(--blue);
+        }
+
+        /* GRID PRINCIPAL */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 14px;
+            padding: 16px;
+        }
+
+        /* CARTES */
+        .game-card {
+            background: var(--white);
+            padding: 12px;
+            border-radius: 12px;
+            box-shadow: 0 3px 7px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+        }
+
+        .game-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.13);
+        }
+
+        .game-card.emprunte {
+            opacity: 0.5;
+            filter: grayscale(100%);
+        }
+
+        /* CARTE SELECTIONNEE AU HASARD */
+        .game-card.selected {
+            outline: 3px solid var(--blue);
+            outline-offset: 2px;
+            animation: selectedPulse 0.8s ease-in-out 2;
+        }
+
+        @keyframes selectedPulse {
+            50% {
+                box-shadow: 0 0 16px rgba(37, 99, 235, 0.55);
+            }
+        }
+
+        /* IMAGE */
+        .game-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+            border-radius: 6px;
+            padding: 10px 0;
+        }
+
+        /* TEXTE */
+        .game-card .text-content {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            margin-top: 8px;
+        }
+
+        .game-card h3 {
+            font-size: 16px;
+            margin: 6px 0 10px;
+            line-height: 1.3;
+            min-height: 2.6em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .game-card p {
+            font-size: 13px;
+            color: var(--text-light);
+            margin: 2px 0;
+            line-height: 1.4;
+            text-align: left;
+        }
+
+        /* MESSAGE VIDE / ERREUR */
+        .empty-message {
+            grid-column: 1 / -1;
+            text-align: center;
+            color: var(--text-light);
+            padding: 40px 15px;
+            font-size: 16px;
+        }
+
+        .error-message {
+            color: #b91c1c;
+        }
+        
+        /* FENETRE MODALE */
+        .game-modal {
+            width: min(500px, calc(100% - 30px));
+            max-height: 85vh;
+            padding: 0;
+            border: none;
+            border-radius: 14px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+            color: var(--text);
+            position: fixed;
+            inset: 0;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .game-modal::backdrop {
+            background: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(3px);
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 15px 20px;
+            background: linear-gradient(135deg, #1f2937, #111827);
+            color: white;
+        }
+
+        .modal-header h2 {
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        #closeModal {
+            border: none;
+            background: none;
+            color: white;
+            font-size: 12px;
+            cursor: pointer;
+            line-height: 1;
+            padding: 2px 5px;
+        }
+
+        .modal-content {
+            padding: 20px;
+            max-height: calc(85vh - 65px);
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        #modalSummary {
+            margin: 0 0 20px;
+            line-height: 1.6;
+            white-space: pre-line;
+        }
+
+        .rules-button {
+            display: table;
+            width: auto;
+            margin: 20px auto 0;
+            padding: 11px 18px;
+            border-radius: 7px;
+            background: var(--blue-light);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .rules-button:hover {
+            background: var(--blue);
+        }
+
+        .rules-button[hidden] {
+            display: none;
+        }
+
+
+        /* TABLETTES ET MOBILES */
+        @media (max-width: 700px) {
+
+            header {
+                padding-top: 55px;
+            }
+
+            .libraries {
+                top: 10px;
+                right: 10px;
+                max-width: calc(100% - 20px);
+            }
+
+            .filters {
+                gap: 7px;
+                margin: 12px 8px;
+                justify-content: center;
+            }
+
+            .filter-group {
+                flex: 1 1 calc(50% - 7px);
+                min-width: 0;
+            }
+
+            .filter-group summary {
+                width: 100%;
+                min-width: 0;
+                padding: 9px 25px 9px 8px;
+                text-align: center;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .filter-group .filter-options {
+                left: 0;
+                right: auto;
+                max-width: calc(100vw - 20px);
+                min-width: min(150px, calc(100vw - 20px));
+                white-space: normal;
+            }
+
+            /* Les panneaux situés dans la moitié droite */
+            .filter-group:nth-child(even) .filter-options {
+                left: auto;
+                right: 0;
+            }
+
+            .reset-button,
+            .random-button {
+                flex: 1 1 calc(50% - 7px);
+                min-width: 0;
+                max-width: 100%;
+                white-space: normal;
+                padding: 10px 6px;
+                text-align: center;
+            }
+
+            .game-modal {
+                max-height: 90dvh;
+            }
+
+            .modal-content {
+                max-height: calc(90dvh - 60px);
+            }
+
+        }
+
+
+        /* PETITS MOBILES */
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+                padding: 10px;
+            }
+
+            .game-card {
+                padding: 9px;
+            }
+
+            .game-card img {
+                height: 120px;
+            }
+
+            .game-card h3 {
+                font-size: 14px;
+            }
+
+            .game-card p {
+                font-size: 12px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <nav id="libraries" class="libraries"></nav>
+
+        <h1>🎲 Jeux de Société 🎲</h1>
+
+        <div class="game-counts">
+            <div id="gameCount" class="game-count"></div>
+            <div id="gameCount2" class="game-count"></div>
+        </div>
+
+    </header>
+
+
+    <!-- FILTRES ET BOUTONS -->
+    <div class="filters">
+
+        <details class="filter-group">
+            <summary id="ageSummary">Âge</summary>
+            <div class="filter-options" id="ageFilter"></div>
+        </details>
+
+        <details class="filter-group">
+            <summary id="categorySummary">Catégorie</summary>
+            <div class="filter-options" id="categoryFilter"></div>
+        </details>
+
+        <details class="filter-group">
+            <summary id="playersSummary">Joueurs</summary>
+            <div class="filter-options" id="playersFilter"></div>
+        </details>
+
+        <details class="filter-group">
+            <summary id="durationSummary">Durée</summary>
+            <div class="filter-options" id="durationFilter"></div>
+        </details>
+
+
+        <details class="filter-group sort-group">
+            <summary id="sortSummary">Tri</summary>
+            <div class="filter-options" id="sortFilter"></div>
+        </details>
+
+
+        <button
+            type="button"
+            id="resetFilters"
+            class="action-button reset-button">
+            ↺ Réinitialiser
+        </button>
+
+
+        <button
+            type="button"
+            id="randomGame"
+            class="action-button random-button">
+            🎯 Hasard
+        </button>
+
+    </div>
+
+
+    <!-- LISTE DES JEUX -->
+    <div class="container" id="gameList">
+        <div class="empty-message">Chargement des jeux...</div>
+    </div>
+    
+    <!-- FENÊTRE MODALE -->
+    <dialog id="gameModal" class="game-modal">
+
+        <div class="modal-header">
+            <h2 id="modalTitle"></h2>
+            <button type="button" id="closeModal" aria-label="Fermer">
+                &times;
+            </button>
+        </div>
+
+        <div class="modal-content">
+
+            <p id="modalSummary"></p>
+
+            <a
+                id="modalRules"
+                class="rules-button"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                hidden>
+                📖 Consulter les règles (PDF)
+            </a>
+
+        </div>
+
+    </dialog>
+
+
+    <script>
+
+        // ==========================================
+        // CONFIGURATION ET VARIABLES GLOBALES
+        // ==========================================
+
+        const CACHE_VERSION = "1.0";
+
+        const params = new URLSearchParams(window.location.search);
+        const uParam = params.get("u") || "1";
+
+        const u = /^\d+$/.test(uParam)
+            ? String(Number(uParam))
+            : "1";
+
+        let jeux = [];
+        let filtres = {};
+        let nbJeuxPossedes = 0;
+        let currentGames = [];
+
+        let manifest = {};
+
+        let modalRequestId = 0;
+        
+        const gameDetailsCache = new Map();
+        const rulesCache = new Map();
+        const gameCards = new Map();
+
+
+        // ==========================================
+        // OUTILS GENERAUX
+        // ==========================================
+
+        function createOption(value, text, type = "checkbox") {
+
+            const label = document.createElement("label");
+
+            const checkbox = document.createElement("input");
+            checkbox.type = type;
+            checkbox.value = value;
+
+            const span = document.createElement("span");
+            span.textContent = text;
+
+            label.appendChild(checkbox);
+            label.appendChild(span);
+
+            return label;
+
+        }
+
+        function setMessage(message, isError = false) {
+
+            const gameList = document.getElementById("gameList");
+
+            gameList.innerHTML = "";
+
+            const div = document.createElement("div");
+
+            div.className = "empty-message";
+
+            if (isError) {
+                div.classList.add("error-message");
+            }
+
+            div.textContent = message;
+
+            gameList.appendChild(div);
+
+        }
+        
+
+        // ==========================================
+        // CHARGEMENT ET VALIDATION DES DONNEES
+        // ==========================================
+
+        async function fetchManifest() {
+
+            const response = await fetch("manifest.json?v=" + CACHE_VERSION);
+
+            if (!response.ok) {
+                throw new Error("Impossible de charger manifest.json");
+            }
+
+            const data = await response.json();
+            if (!data || typeof data !== "object" || Array.isArray(data)) {
+                throw new Error("Format manifest.json invalide");
+            }
+            
+            const manifest = {
+                nb: data.nb,
+                data: String(data.data || "Data/"),
+                img: String(data.img || "Images/"),
+                regles: String(data.regles || "")
+            };
+
+            // Validation du nombre de ludothèques
+            if (!Number.isInteger(manifest.nb) || manifest.nb < 1) {
+                throw new Error("Manifest invalide : nb doit être un entier supérieur ou égal à 1.");
+            }
+
+            // Vérification de l'existence des dossiers
+            async function checkDirectory(path) {
+                try {
+                    const url = path.replace(/\/?$/, "/") + "_check.txt";
+                    const response = await fetch(url, {method: "GET", cache: "no-store"});
+                    return response.ok;
+                } catch (error) {
+                    return false;
+                }
+            }
+
+            if (!await checkDirectory(manifest.data)) {
+                throw new Error("Dossier data introuvable : " + manifest.data);
+            }
+
+            if (!await checkDirectory(manifest.img)) {
+                throw new Error("Dossier img introuvable : " + manifest.img);
+            }
+
+            if (manifest.regles && !await checkDirectory(manifest.regles)) {
+                console.warn("Dossier regles introuvable : " + manifest.regles);
+                manifest.regles = "";
+            }
+
+            return manifest;
+            
+        }
+
+        async function fetchGamesFile(number) {
+
+            const response = await fetch("jeux" + number + ".json?v=" + CACHE_VERSION);
+
+            if (!response.ok) {
+                throw new Error("Impossible de charger jeux" + number + ".json");
+            }
+
+            const data = await response.json();
+
+            if (!data || typeof data !== "object" || !Array.isArray(data.jeux)) {
+                throw new Error("Format JSON invalide dans jeux" + number + ".json");
+            }
+
+            data.jeux = data.jeux
+                .filter(game => game && typeof game === "object" && game.nom)
+                .map(game => ({nom: String(game.nom), emprunt: game.emprunt ?? ""}));
+
+            return data;
+
+        }
+
+
+        // ==========================================
+        // CHARGEMENT DES DETAILS DES JEUX
+        // ==========================================
+
+        async function fetchGameDetails(name) {
+
+            if (gameDetailsCache.has(name)) {
+                return gameDetailsCache.get(name);
+            }
+
+            const promise = (async () => {
+
+                const response = await fetch(manifest.data + encodeURIComponent(name) + ".json?v=" + CACHE_VERSION);
+
+                if (!response.ok) {
+                    throw new Error("Impossible de charger " + name + ".json");
+                }
+
+                const data = await response.json();
+
+                if (!data || typeof data !== "object") {
+                    throw new Error("Format JSON invalide pour " + name);
+                }
+
+                return {
+                    nom_complet: String(data.nom || name),
+
+                    categories: Array.isArray(data.categories)
+                        ? data.categories.map(String)
+                        : [],
+
+                    age: String(data.age ?? ""),
+
+                    nbjoueurs: String(data.nbjoueurs ?? ""),
+
+                    duree: Number(data.duree) || 0,
+
+                    resume: String(data.resume || ""),
+
+                    img: String(data.img || "").replace(/^\./, "")
+                };
+
+            })();
+
+            gameDetailsCache.set(name, promise);
+
+            try {
+                return await promise;
+
+            } catch (error) {
+                gameDetailsCache.delete(name);
+                throw error;
+
+            }
+
+        }
+
+
+        // ==========================================
+        // GESTION DES IMAGES ET DES REGLES
+        // ==========================================
+
+        async function getGameImage(name, extension) {
+
+            if (!extension) {
+                return getDefaultImage();
+            }
+
+            return manifest.img + encodeURIComponent(name) + "." + extension + "?v=" + CACHE_VERSION;
+
+        }
+
+        function getDefaultImage() {
+            return manifest.img + "_default.webp?v=" + CACHE_VERSION;
+        }
+
+        async function findGameRules(name) {
+
+            // Aucune recherche si le dossier des règles n'est pas configuré
+            if (!manifest.regles) {
+                return null;
+            }
+
+            if (rulesCache.has(name)) {
+                return rulesCache.get(name);
+            }
+
+            const promise = (async () => {
+
+                async function checkPdf(url) {
+
+                    try {
+
+                        const response = await fetch(url, {method: "HEAD"});
+
+                        if (!response.ok) {
+                            return null;
+                        }
+
+                        const size = response.headers.get("Content-Length");
+
+                        return {
+                            url: url,
+                            size: size ? Number(size) : null
+                        };
+
+                    } catch (error) {
+
+                        return null;
+
+                    }
+
+                }
+
+                const baseUrl = manifest.regles + encodeURIComponent(name);
+
+                // Priorité au PDF français
+                let result = await checkPdf(baseUrl + ".pdf?v=" + CACHE_VERSION);
+
+                if (result) {
+                    return result;
+                }
+
+                // Si absent, recherche du PDF anglais
+                result = await checkPdf(baseUrl + "_en.pdf?v=" + CACHE_VERSION);
+
+                if (result) {
+                    result.en = true;
+                    return result;
+                }
+
+                return null;
+
+            })();
+
+            rulesCache.set(name, promise);
+
+            try {
+                return await promise;
+
+            } catch (error) {
+                rulesCache.delete(name);
+                throw error;
+
+            }
+
+        }
+
+        function formatFileSize(bytes) {
+
+            if (bytes === null || !Number.isFinite(bytes)) {
+                return "";
+            }
+
+            const mb = bytes / (1024 * 1024);
+
+            return mb >= 1
+                ? mb.toFixed(1) + " MB"
+                : Math.round(bytes / 1024) + " Ko";
+
+        }
+
+
+        // ==========================================
+        // CONSTRUCTION DE LA LUDOTHEQUE
+        // ==========================================
+
+        async function loadGames() {
+
+            // Chargement du manifest
+            manifest = await fetchManifest();
+
+            // Numéro de ludothèque demandé
+            const libraryNumber = Number(u);
+
+            if (!Number.isInteger(libraryNumber) || libraryNumber < 1 || libraryNumber > manifest.nb) {
+                throw new Error("Ludothèque inexistante : " + u);
+            }
+
+            // Chargement de toutes les ludothèques en parallèle
+            const results = await Promise.all(
+                Array.from(
+                    { length: manifest.nb },
+                    (_, index) => fetchGamesFile(index + 1)
+                )
+            );
+
+            // Liste de la ludothèque principale
+            const mainData = results[libraryNumber - 1];
+
+            nbJeuxPossedes = mainData.jeux.length;
+
+            filtres = {
+
+                ages: Array.isArray(mainData.filtres?.ages)
+                    ? [...mainData.filtres.ages]
+                    : [7, 77],
+
+                joueurs: Array.isArray(mainData.filtres?.joueurs)
+                    ? [...mainData.filtres.joueurs]
+                    : [1],
+
+                duree: Array.isArray(mainData.filtres?.duree)
+                    ? [...mainData.filtres.duree]
+                    : [6, 66]
+
+            };
+
+            // Copie des jeux de la ludothèque principale
+            jeux = mainData.jeux.map(game => ({ ...game }));
+
+            // Ajout des jeux empruntés aux autres ludothèques
+            results.forEach((data, index) => {
+
+                const number = index + 1;
+
+                if (number === libraryNumber) return;
+
+                const borrowedGames = data.jeux
+                    .filter(game => String(game.emprunt || "") === u)
+                    .map(game => ({...game, emprunt: "", emprunteDepuis: number}));
+
+                jeux.push(...borrowedGames);
+
+            });
+
+            // Navigation entre les ludothèques
+            generateLibraryLinks(
+                Array.from(
+                    { length: manifest.nb },
+                    (_, index) => index + 1
+                )
+            );
+
+        }
+
+
+        // ==========================================
+        // NAVIGATION ENTRE LES LUDOTHEQUES
+        // ==========================================
+
+        function generateLibraryLinks(libraries) {
+
+            const nav = document.getElementById("libraries");
+
+            nav.innerHTML = "";
+
+            libraries.sort((a, b) => a - b);
+
+            libraries.forEach(number => {
+
+                const link = document.createElement("a");
+
+                link.href = "?u=" + number;
+
+                link.textContent = "" + number;
+
+                if (String(number) === u) {
+                    link.classList.add("active");
+                }
+
+                nav.appendChild(link);
+
+            });
+
+        }
+
+
+        // ==========================================
+        // GENERATION DES FILTRES
+        // ==========================================
+        
+        function generateCheckboxFilters(containerId, summaryId, items) {
+
+            const container = document.getElementById(containerId);
+
+            container.innerHTML = "";
+
+            items.forEach(item => {
+                container.appendChild(
+                    createOption(item.value, item.text)
+                );
+            });
+
+            updateFilterSummary(containerId, summaryId);
+
+        }
+
+        function generateAgeFilters(ages) {
+
+            const values = [...ages]
+                .map(Number)
+                .filter(Number.isFinite)
+                .sort((a, b) => a - b);
+
+            const items = [];
+
+            if (values.length === 0) return;
+
+            items.push({
+                value: `0-${values[0]}`,
+                text: `- ${values[0]} ans`
+            });
+
+            for (let i = 0; i < values.length - 1; i++) {
+
+                items.push({
+                    value: `${values[i]}-${values[i + 1]}`,
+                    text: `${values[i]}-${values[i + 1]} ans`
+                });
+
+            }
+
+            items.push({
+                value: `${values[values.length - 1]}-200`,
+                text: `${values[values.length - 1]} ans et +`
+            });
+
+            generateCheckboxFilters(
+                "ageFilter",
+                "ageSummary",
+                items
+            );
+
+        }
+
+        function generateCategoryFilters(categories) {
+
+            const uniqueCategories = [...new Set(categories)];
+
+            uniqueCategories.sort((a, b) => {
+
+                if (a === "Jeux prêtés") return 1;
+                if (b === "Jeux prêtés") return -1;
+
+                if (a === "Jeux empruntés") return 1;
+                if (b === "Jeux empruntés") return -1;
+
+                return a.localeCompare(b, "fr");
+
+            });
+
+            const items = uniqueCategories.map(category => ({
+
+                value: category,
+                text: category
+
+            }));
+
+            // Bloc filtre
+            const container = document.getElementById("categoryFilter");
+
+            container.innerHTML = "";
+
+            let separatorAdded = false;
+
+            uniqueCategories.forEach(category => {
+
+                if (!separatorAdded && (category === "Jeux empruntés" || category === "Jeux prêtés")) {
+
+                    const separator = document.createElement("hr");
+                    separator.style.border = "none";
+                    separator.style.borderTop = "1px solid #d1d5db";
+                    separator.style.margin = "7px 0";
+
+                    container.appendChild(separator);
+
+                    separatorAdded = true;
+                }
+
+                container.appendChild(createOption(category, category));
+
+            });
+
+            updateFilterSummary("categoryFilter", "categorySummary");
+
+        }
+
+        function generatePlayersFilters(players) {
+
+            const values = [...players]
+                .map(Number)
+                .filter(Number.isFinite)
+                .sort((a, b) => a - b);
+
+            const items = [];
+
+            if (values.length === 0) return;
+
+            for (let i = 0; i < values.length - 1; i++) {
+
+                items.push({
+                    value: String(values[i]),
+                    text: values[i] + " joueur(s)"
+                });
+
+            }
+
+            items.push({
+                value: values[values.length - 1] + "+",
+                text: values[values.length - 1] + "+ joueurs"
+            });
+
+            generateCheckboxFilters(
+                "playersFilter",
+                "playersSummary",
+                items
+            );
+
+        }
+
+        function generateDurationFilters(durations) {
+
+            const values = [...durations]
+                .map(Number)
+                .filter(value => Number.isFinite(value) && value > 0)
+                .sort((a, b) => a - b);
+
+            const items = [];
+
+            if (values.length === 0) return;
+
+            items.push({
+                value: `1-${values[0]}`,
+                text: `< ${values[0]} minutes`
+            });
+
+            for (let i = 0; i < values.length - 1; i++) {
+                items.push({
+                    value: `${values[i]}-${values[i + 1]}`,
+                    text: `${values[i]} - ${values[i + 1]} minutes`
+                });
+            }
+
+            items.push({
+                value: `${values[values.length - 1]}-60000`,
+                text: `> ${values[values.length - 1]} minutes`
+            });
+
+            generateCheckboxFilters(
+                "durationFilter",
+                "durationSummary",
+                items
+            );
+
+        }
+
+        function generateSortFilters() {
+
+            const items = [
+                { value: "", text: "A → Z" },
+                { value: "age", text: "Âge" },
+                { value: "players", text: "Nb joueurs" },
+                { value: "duration", text: "Durée" }
+            ];
+
+            const container = document.getElementById("sortFilter");
+
+            container.innerHTML = "";
+
+            items.forEach(item => {
+
+                const label = createOption(item.value, item.text);
+
+                if (item.value === "") {
+                    label.querySelector("input").checked = true;
+                }
+
+                container.appendChild(label);
+
+            });
+
+            updateSortSummary();
+
+        }
+
+
+        // ==========================================
+        // GESTION DES SELECTIONS DES FILTRES
+        // ==========================================
+        
+        function getSelectedValues(containerId) {
+
+            const container = document.getElementById(containerId);
+
+            return [...container.querySelectorAll('input[type="checkbox"]:checked')].map(checkbox => checkbox.value);
+
+        }
+
+        function updateFilterSummary(containerId, summaryId) {
+
+            const container = document.getElementById(containerId);
+            const summary = document.getElementById(summaryId);
+
+            const checked = container.querySelectorAll('input[type="checkbox"]:checked').length;
+
+            const titles = {
+                ageFilter: "Âge",
+                categoryFilter: "Catégorie",
+                playersFilter: "Joueurs",
+                durationFilter: "Durée"
+            };
+
+            const title = titles[containerId];
+
+            summary.textContent = checked > 0
+                ? title + " (" + checked + ")"
+                : title;
+
+        }
+
+        function updateSortSummary() {
+
+            // A -> Z par défaut si pas de case cochée
+            const checked = document.querySelectorAll(
+                '#sortFilter input[type="checkbox"]:checked'
+            );
+
+            if (checked.length === 0) {
+                const alphabetical = document.querySelector('#sortFilter input[value=""]');
+                alphabetical.checked = true;
+            }
+
+            // MàJ du tri
+            const selected = document.querySelector('#sortFilter input[type="checkbox"]:checked');
+
+            const summary = document.getElementById("sortSummary");
+
+            summary.textContent = selected
+                ? "Tri : " + selected.nextElementSibling.textContent
+                : "Tri";
+
+        }
+
+        function updateAllFilterSummaries() {
+
+            updateFilterSummary("ageFilter", "ageSummary");
+
+            updateFilterSummary("categoryFilter", "categorySummary");
+
+            updateFilterSummary("playersFilter", "playersSummary");
+
+            updateFilterSummary("durationFilter", "durationSummary");
+
+            updateSortSummary();
+
+        }
+
+
+        // ==========================================
+        // APPLICATION DES FILTRES
+        // ==========================================
+        
+        function isAgeMatch(ageRange, filters) {
+
+            if (!ageRange) return false;
+
+            // Age minimum du jeu : par exemple "7+" ou "7-99"
+            const minAge = parseFloat(ageRange);
+
+            if (!Number.isFinite(minAge)) return false;
+
+            // Au moins une tranche sélectionnée doit correspondre
+            return filters.some(filter => {
+
+                const [minFilter, maxFilter] = filter.split("-").map(Number);
+
+                // Tranche basse : -7
+                if (minFilter === 0) {
+                    return minAge <= maxFilter;
+                }
+
+                // Tranche haute : 10+
+                if (maxFilter >= 200) {
+                    return minAge >= minFilter;
+                }
+
+                // Tranche intermédiaire : 7-10
+                return (
+                    minAge >= minFilter &&
+                    minAge <= maxFilter
+                );
+
+            });
+
+        }
+
+        function isPlayerMatch(playerRange, filters) {
+
+            if (!playerRange) return false;
+
+            const parts = playerRange.split("-");
+
+            const minPlayer = parseFloat(parts[0]);
+
+            const maxPlayer = parts.length === 1
+                ? minPlayer
+                : (parts[1] === "" ? Infinity : parseFloat(parts[1]));
+
+            if (!Number.isFinite(minPlayer)) return false;
+
+            return filters.some(filter => {
+
+                if (filter.endsWith("+")) {
+                    const value = parseFloat(filter);
+                    return maxPlayer >= value;
+                }
+
+                const value = parseFloat(filter);
+
+                return minPlayer <= value && maxPlayer >= value;
+
+            });
+
+        }
+
+        function isDurationMatch(duration, filters) {
+
+            if (!duration || duration <= 0) return false;
+
+            return filters.some(filter => {
+
+                const [minDuration, maxDuration] =
+                    filter.split("-").map(Number);
+
+                return (
+                    duration >= minDuration &&
+                    duration <= maxDuration
+                );
+
+            });
+
+        }
+
+        function applyFilters(games) {
+
+            const ageFilters = getSelectedValues("ageFilter");
+
+            const categoryFilters = getSelectedValues("categoryFilter");
+
+            const playersFilters = getSelectedValues("playersFilter");
+
+            const durationFilters = getSelectedValues("durationFilter");
+
+            return games.filter(game => {
+
+                // Age
+                const isAgeValid =
+                    ageFilters.length === 0 ||
+                    isAgeMatch(game.age, ageFilters);
+
+                // Joueurs
+                const isPlayersValid =
+                    playersFilters.length === 0 ||
+                    isPlayerMatch(game.nbjoueurs, playersFilters);
+
+                // Durée
+                const isDurationValid =
+                    durationFilters.length === 0 ||
+                    isDurationMatch(game.duree, durationFilters);
+
+                // Catégorie
+                const isCategoryValid =
+                    categoryFilters.length === 0 ||
+                    categoryFilters.some(category =>
+                        game.categories.includes(category)
+                    );
+
+                // ET entre les différentes familles de filtres
+                return (
+                    isAgeValid &&
+                    isPlayersValid &&
+                    isDurationValid &&
+                    isCategoryValid
+                );
+
+            });
+
+        }
+
+
+        // ==========================================
+        // TRI DES JEUX
+        // ==========================================
+
+        function sortGames(games, sortBy) {
+
+            const sorted = [...games];
+
+            switch (sortBy) {
+
+                case "duration":
+
+                    return sorted.sort((a, b) => {
+
+                        const durationA =
+                            a.duree === 0 ? Infinity : a.duree;
+
+                        const durationB =
+                            b.duree === 0 ? Infinity : b.duree;
+
+                        return durationA - durationB;
+
+                    });
+
+                case "players":
+
+                    return sorted.sort((a, b) => {
+
+                        const minA = a.nbjoueurs
+                            ? parseInt(a.nbjoueurs.split("-")[0])
+                            : Infinity;
+
+                        const minB = b.nbjoueurs
+                            ? parseInt(b.nbjoueurs.split("-")[0])
+                            : Infinity;
+
+                        return (
+                            (Number.isFinite(minA) ? minA : Infinity) -
+                            (Number.isFinite(minB) ? minB : Infinity)
+                        );
+
+                    });
+
+                case "age":
+
+                    return sorted.sort((a, b) => {
+
+                        const minA = a.age
+                            ? parseInt(a.age.split("-")[0])
+                            : Infinity;
+
+                        const minB = b.age
+                            ? parseInt(b.age.split("-")[0])
+                            : Infinity;
+
+                        return (
+                            (Number.isFinite(minA) ? minA : Infinity) -
+                            (Number.isFinite(minB) ? minB : Infinity)
+                        );
+
+                    });
+
+                default:
+
+                    return sorted.sort((a, b) =>
+                        (a.nomAffiche || a.nom).localeCompare(
+                            b.nomAffiche || b.nom,
+                            "fr"
+                        )
+                    );
+
+            }
+
+        }
+
+
+        // ==========================================
+        // AFFICHAGE DES JEUX
+        // ==========================================
+
+        function displayGames(games) {
+
+            const gameList = document.getElementById("gameList");
+
+            gameList.innerHTML = "";
+
+            gameCards.clear();
+
+            if (games.length === 0) {
+
+                setMessage("Aucun jeu ne correspond aux filtres.");
+
+                updateGameCount(0);
+
+                return;
+
+            }
+
+            const fragment = document.createDocumentFragment();
+
+            games.forEach(game => {
+
+                const gameCard = document.createElement("div");
+
+                gameCard.classList.add("game-card");
+
+                if (Boolean(game.emprunt)) {
+                    gameCard.classList.add("emprunte");
+                }
+                
+                gameCard.setAttribute("role", "button");
+                gameCard.setAttribute("tabindex", "0");
+
+                gameCard.addEventListener("keydown", event => {
+                    if ( event.key === "Enter" ||event.key === " ") {
+                        event.preventDefault();
+                        openGameModal(game);
+                    }
+                });
+
+                const img = document.createElement("img");
+
+                img.alt = game.nom_complet || game.nom;
+                img.loading = "lazy";
+
+                // Image par défaut uniquement si les détails ne sont pas encore disponibles
+                if (game.image) {
+                    img.src = game.image;
+                } else {
+                    img.src = getDefaultImage();
+                }
+
+                img.onerror = () => {
+
+                    // Éviter une boucle si l'image par défaut est également absente
+                    img.onerror = null;
+
+                    const defaultImage = getDefaultImage();
+
+                    if (!img.src.includes("_default.webp")) {
+                        img.src = defaultImage;
+                    }
+
+                };
+
+                const textContent = document.createElement("div");
+
+                textContent.className = "text-content";
+
+                const title = document.createElement("h3");
+
+                title.textContent = game.nomAffiche || game.nom;
+
+                const age = document.createElement("p");
+
+                const players = document.createElement("p");
+
+                const duration = document.createElement("p");
+
+                textContent.appendChild(title);
+                textContent.appendChild(age);
+                textContent.appendChild(players);
+                textContent.appendChild(duration);
+
+                gameCard.appendChild(img);
+                gameCard.appendChild(textContent);
+
+                gameCard.addEventListener("click", () => {
+
+                    openGameModal(game);
+
+                });
+
+                gameCards.set(game, gameCard);
+
+                fragment.appendChild(gameCard);
+
+                // Si les détails sont déjà disponibles
+                if (game.nom_complet) {
+                    updateGameCard(game);
+                }
+
+            });
+
+            gameList.appendChild(fragment);
+
+            updateGameCount(games.length);
+
+        }
+
+        function updateGameCard(game) {
+
+            const card = gameCards.get(game);
+
+            if (!card) return;
+
+            const img = card.querySelector("img");
+
+            const title = card.querySelector("h3");
+
+            const paragraphs = card.querySelectorAll("p");
+
+            // Nom
+            title.textContent = game.nomAffiche || game.nom;
+
+            // Image
+            if (game.image) {
+                img.src = game.image;
+            }
+
+            // Informations
+            paragraphs[0].textContent =
+                "Âge : " + (game.age || "?");
+
+            paragraphs[1].textContent =
+                "Joueurs : " + (game.nbjoueurs || "?");
+
+            paragraphs[2].textContent =
+                "Durée : " +
+                (game.duree
+                    ? game.duree + " minutes"
+                    : "?");
+
+        }
+
+
+        // ==========================================
+        // ACTUALISATION DE LA LUDOTHEQUE
+        // ==========================================
+
+        function refreshGames() {
+
+            updateAllFilterSummaries();
+
+            const filteredGames = applyFilters(jeux);
+
+            const selectedSort = document.querySelector('#sortFilter input[type="checkbox"]:checked');
+
+            const sortBy = selectedSort
+                ? selectedSort.value
+                : "";
+
+            currentGames = sortGames(filteredGames, sortBy);
+
+            displayGames(currentGames);
+
+        }
+
+
+        // ==========================================
+        // GESTION DES COMPTEURS
+        // ==========================================
+
+        function updateGameCount(displayed) {
+
+            document.getElementById("gameCount2").textContent =
+                displayed +
+                " jeu" + (displayed > 1 ? "x" : "") +
+                " affiché" + (displayed > 1 ? "s" : "");
+
+        }
+
+
+        // ==========================================
+        // CHARGEMENT PROGRESSIF DES DETAILS
+        // ==========================================
+
+        async function loadGameDetailsProgressively() {
+
+            const batchSize = 10;
+
+            for (let i = 0; i < jeux.length; i += batchSize) {
+
+                const batch = jeux.slice(i, i + batchSize);
+
+                await Promise.all(batch.map(async game => {
+
+                    try {
+
+                        const details = await fetchGameDetails(game.nom);
+
+                        Object.assign(game, details);
+
+                        game.image = await getGameImage(game.nom, game.img);
+
+                        game.nomAffiche = game.nom_complet;
+
+                        if (game.emprunteDepuis) {
+                            game.nomAffiche += "*";
+                        }
+
+                        if (game.emprunt) {
+                            game.categories.push("Jeux prêtés");
+                        }
+
+                        if (game.emprunteDepuis) {
+                            game.categories.push("Jeux empruntés");
+                        }
+
+                        updateGameCard(game);
+
+                    } catch (error) {
+
+                        console.warn(
+                            "Jeu non trouvé : " + game.nom,
+                            error.message
+                        );
+
+                    }
+
+                }));
+
+            }
+
+            // Tous les détails sont maintenant chargés
+
+            generateAgeFilters(filtres.ages);
+
+            generateCategoryFilters(
+                jeux
+                    .filter(game => game.nom_complet)
+                    .flatMap(game => game.categories)
+            );
+
+            generatePlayersFilters(filtres.joueurs);
+
+            generateDurationFilters(filtres.duree);
+
+            generateSortFilters();
+
+            refreshGames();
+
+        }
+
+
+        // ==========================================
+        // ACTIONS UTILISATEUR
+        // ==========================================
+        
+        function resetFilters() {
+
+            document.querySelectorAll('.filter-options input[type="checkbox"]').forEach(checkbox => {checkbox.checked = false;});
+
+            // Recocher le tri alphabétique
+            const alphabetical = document.querySelector('#sortFilter input[value=""]');
+
+            if (alphabetical) {
+                alphabetical.checked = true;
+            }
+
+            refreshGames();
+
+        }
+
+        function selectRandomGame() {
+
+            // Exclure les jeux prêtés
+            const availableGames = currentGames.filter(game => !game.emprunt);
+
+            if (availableGames.length === 0) {
+                return;
+            }
+
+            const selectedGame = availableGames[Math.floor(Math.random() * availableGames.length)];
+
+            // Suppression ancienne selection
+            document.querySelectorAll(".game-card.selected").forEach(card => card.classList.remove("selected"));
+
+            // Retrouver la carte correspondant au jeu sélectionné
+            const selectedCard = gameCards.get(selectedGame);
+
+            if (selectedCard) {
+
+                selectedCard.classList.add("selected");
+
+                selectedCard.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+            }
+
+        }
+
+
+        // ==========================================
+        // GESTION DE LA FENETRE MODALE
+        // ==========================================
+        
+        async function openGameModal(game) {
+    
+            const requestId = ++modalRequestId;
+
+            const modal = document.getElementById("gameModal");
+
+            const title = document.getElementById("modalTitle");
+
+            const summary = document.getElementById("modalSummary");
+
+            const rules = document.getElementById("modalRules");
+
+            title.textContent = game.nom_complet || game.nom;
+
+            summary.textContent = game.resume || "Aucun résumé disponible.";
+
+            // Masquer le bouton pendant la recherche
+
+            rules.hidden = true;
+            rules.removeAttribute("href");
+
+            modal.showModal();
+
+            // Recherche des règles PDF
+            let rulesData = null;
+
+            try {
+                rulesData = await findGameRules(game.nom);
+            } catch (error) {
+                console.warn("Impossible de rechercher les règles de " + game.nom, error.message);
+            }
+
+            if (!modal.open || requestId !== modalRequestId) {
+                return;
+            }
+
+            if (rulesData) {
+
+                rules.href = rulesData.url;
+
+                const size = formatFileSize(rulesData.size);
+
+                rules.textContent =
+                    "📖 Consulter les règles (PDF" +
+                    (rulesData.en ? " EN" : "") +
+                    (size ? ", " + size : "") +
+                    ")";
+
+                rules.hidden = false;
+
+            }
+
+        }
+    
+
+        // ==========================================
+        // GESTION DES EVENEMENTS
+        // ==========================================
+        
+        document.querySelectorAll(".filter-group").forEach(group => {
+
+            group.addEventListener("change", event => {
+
+                if (!event.target.matches('input[type="checkbox"]')) {
+                    return;
+                }
+
+                // Le tri est à sélection unique
+                if (group.classList.contains("sort-group")) {
+
+                    const selected = event.target;
+
+                    group.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+
+                        if (checkbox !== selected) {
+                            checkbox.checked = false;
+                        }
+
+                    });
+
+                }
+
+                refreshGames();
+
+            });
+
+        });
+
+        // FERMETURE DES LISTES
+        
+        // A l'ouverture d'une autre
+        document.querySelectorAll(".filter-group").forEach(group => {
+
+            group.addEventListener("toggle", () => {
+
+                if (group.open) {
+
+                    document.querySelectorAll(".filter-group").forEach(other => {
+                        if (other !== group) {
+                            other.open = false;
+                        }
+                    });
+
+                }
+
+            });
+
+        });
+        
+        // Au clic ailleurs
+        document.addEventListener("click", event => {
+
+            document.querySelectorAll(".filter-group").forEach(group => {
+
+                if (!group.contains(event.target)) {
+                    group.open = false;
+                }
+
+            });
+
+        });
+        
+        // Au scroll
+        window.addEventListener("scroll", () => {
+
+            document.querySelectorAll(".filter-group[open]").forEach(group => {
+                group.open = false;
+            });
+
+        }, { passive: true });
+
+
+        // ==========================================
+        // INITIALISATION DE L'APPLICATION
+        // ==========================================
+
+        async function init() {
+
+            try {
+
+                // Phase 1 : chargement des listes
+                await loadGames();
+
+                // Affichage immédiat des noms
+                displayGames(jeux);
+
+                // Compteur de jeux possédés
+                document.getElementById("gameCount").textContent =
+                    nbJeuxPossedes +
+                    " jeu" + (nbJeuxPossedes > 1 ? "x" : "") +
+                    " possédé" + (nbJeuxPossedes > 1 ? "s" : "");
+
+                // Boutons
+                document.getElementById("resetFilters").addEventListener("click", resetFilters);
+
+                document.getElementById("randomGame").addEventListener("click", selectRandomGame);
+
+                // Fermeture de la modale
+                document.getElementById("closeModal").addEventListener("click", () => {
+                        document.getElementById("gameModal").close();
+                    });
+
+                document.getElementById("gameModal").addEventListener("click", event => {
+
+                        const modal = event.currentTarget;
+
+                        if (event.target === modal) {
+                            modal.close();
+                        }
+
+                    });
+
+                // Phase 2 : chargement progressif des détails
+                loadGameDetailsProgressively().catch(error => {
+                    console.error("Erreur lors du chargement progressif des détails :", error);
+                });
+
+            } catch (error) {
+
+                console.error("Erreur :", error);
+
+                setMessage(
+                    "Impossible de charger la ludothèque.",
+                    true
+                );
+
+            }
+
+        }
+
+        init();
+
+    </script>
+
+</body>
+</html>
