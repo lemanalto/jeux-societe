@@ -1,0 +1,12 @@
+{
+    "nom": "Avocado Smash!",
+    "categories": [
+        "Ambiance",
+        "Adresse, mémoire et rapidité"
+    ],
+    "age": "6+",
+    "nbjoueurs": "2-8",
+    "duree": 10,
+    "img": "webp",
+    "resume": "Dans ce jeu Avocado Smash !, vous devez retourner les cartes Avocat en comptant le nombre de cartes posées et taper au bon moment. Le plus lent prend toutes les cartes du milieu. Mais personne ne veut de Guacamole sur les mains, alors méfiez-vous des cartes spéciales.\nSois le premier à te débarrasser de toutes tes cartes et survis au dernier Smash. Chaque joueur a une pile face cachée devant lui. Maintenant, chacun retourne une carte l'un après l'autre pour que tout le monde puisse la voir en même temps et la place au milieu. Si deux cartes jouées ensemble contiennent le même nombre d’avocats, c’est un smash. Maintenant, tout le monde doit frapper le milieu avec la main. Le dernier joueur perd ce smash et doit placer toutes les cartes du milieu sous sa pile."
+}

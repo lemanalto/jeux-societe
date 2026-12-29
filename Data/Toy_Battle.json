@@ -1,0 +1,12 @@
+{
+    "nom": "Toy Battle",
+    "categories": [
+        "Stratégie",
+        "Guerres et combats"
+    ],
+    "age": "8+",
+    "nbjoueurs": "2",
+    "duree": 20,
+    "img": "webp",
+    "resume": "Lors de votre tour dans le jeu Toy Battle , vous piochez deux troupes jouets ou placez une troupe sur le plateau et appliquez son effet.\nLorsque vous placez une troupe, vous pouvez la placer sur une base vide, une base que vous contrôlez, une base que l'ennemi contrôle avec une troupe de valeur inférieure à celle que vous placez, ou le quartier général de l'ennemi ; cependant, dans tous les cas, vous devez la placer sur un emplacement qui a un chemin continu vers votre propre quartier général via des bases que vous occupez , c'est-à-dire qui ont votre troupe au-dessus. Si vous occupez des bases qui forment un chemin continu autour d'une région, vous récupérez les médailles de cette région. (Vous ne perdez pas ces médailles si l'ennemi occupe plus tard l'une de ces bases.)\nLa partie se termine dès que vous occupez le quartier général de votre adversaire ou que vous remportez le nombre de médailles requis en fonction du plateau de jeu actuel. Si un joueur ne peut pas piocher ou placer une troupe, la partie se termine et celui qui a le plus de médailles gagne."
+}
