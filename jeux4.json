@@ -6,6 +6,7 @@
     },
     "jeux": [
         {"nom": "6_qui_prend"},
+        {"nom": "Azul"},
         {"nom": "Qwirkle"},
         {"nom": "Rummikub"},
         {"nom": "Scrabble"},
